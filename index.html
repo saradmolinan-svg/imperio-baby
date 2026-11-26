@@ -1,0 +1,419 @@
+<!doctype html>
+<html lang="es-CL">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Imperio Baby · Pañales y cuidado de bebé</title>
+<meta name="description" content="Pañales Aiwibi en todas las tallas. Nueva Imperial y Temuco. A domicilio en Nueva Imperial.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600&family=Lora:wght@500;700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --agua:#dfeaea; --agua-2:#eef5f5; --beige:#f0ecdf; --crema:#fffdf9;
+  --rosa:#f7d6dc; --rosa-borde:#d98c9b; --rosa-texto:#a94f63;
+  --celeste:#9cc3ea; --celeste-suave:#cfe0f0; --arena:#e8d5b5; --estrella:#f2cf7e;
+  --taupe:#8c7671; --texto:#332c2e; --suave:#675c5f; --marino:#1d2a56;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{font-family:Poppins,system-ui,sans-serif;color:var(--texto);background:var(--crema);line-height:1.6}
+a{color:inherit}
+.wrap{width:min(1080px,100% - 32px);margin-inline:auto}
+h2{font-family:Lora,serif;font-size:clamp(1.6rem,4vw,2.2rem);text-align:center;line-height:1.25}
+.sub{text-align:center;color:var(--suave);margin:6px 0 32px}
+section{padding:64px 0}
+
+/* Botones */
+button{font:inherit;cursor:pointer;color:inherit}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border-radius:99px;border:2px solid var(--rosa-borde);background:var(--rosa);color:var(--texto);font-weight:600;padding:11px 26px;text-decoration:none;transition:transform .15s,box-shadow .15s}
+.btn:hover{transform:translateY(-2px);box-shadow:0 6px 16px #d98c9b44}
+.btn.claro{background:#fff;border-color:var(--agua)}
+.btn.full{width:100%}
+:focus-visible{outline:3px solid var(--marino);outline-offset:2px}
+
+/* Encabezado */
+header{position:sticky;top:0;z-index:5;background:#fffdf9ee;backdrop-filter:blur(6px);border-bottom:1px solid var(--agua)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;height:70px}
+.marca{display:flex;align-items:baseline;gap:6px;text-decoration:none;white-space:nowrap}
+.marca b{font-family:Lora,serif;font-weight:500;font-size:1.45rem;color:var(--taupe)}
+.marca i{font-family:'Dancing Script',cursive;font-style:normal;font-size:1.6rem;color:var(--rosa-borde)}
+nav{display:flex;gap:26px;font-size:.92rem;font-weight:500}
+nav a{text-decoration:none}
+nav a:hover{color:var(--rosa-texto)}
+.carro-btn{border:2px solid var(--rosa-borde);background:#fff;border-radius:99px;padding:7px 16px;font-weight:600;white-space:nowrap}
+.carro-btn span{display:inline-block;min-width:22px;border-radius:99px;background:var(--rosa);font-size:.8rem;margin-left:4px}
+
+/* Portada */
+.hero{background:var(--agua);position:relative;overflow:hidden;padding:48px 0 64px}
+.hero .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:32px;align-items:center;position:relative}
+.hero h1{font-family:Lora,serif;font-size:clamp(2rem,5.2vw,3.3rem);line-height:1.15;margin-bottom:14px}
+.hero h1 em{font-family:'Dancing Script',cursive;font-style:normal;color:var(--rosa-texto)}
+.hero p{color:var(--suave);font-size:1.05rem;max-width:44ch}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin:22px 0}
+.chip{background:#fff;border-radius:99px;padding:6px 16px;font-size:.85rem;font-weight:600;box-shadow:0 2px 8px #0000000d}
+.acciones{display:flex;flex-wrap:wrap;gap:12px}
+.logo{width:min(330px,100%);aspect-ratio:1;margin-inline:auto;position:relative}
+.logo svg,.logo img{width:100%;height:100%;display:block}
+.logo img{object-fit:contain}
+.deco{position:absolute;pointer-events:none;animation:flotar 6s ease-in-out infinite}
+@keyframes flotar{50%{transform:translateY(-10px)}}
+@media (prefers-reduced-motion:reduce){.deco{animation:none}html{scroll-behavior:auto}.btn{transition:none}}
+
+/* Productos */
+.productos{display:grid;grid-template-columns:1fr 1fr;gap:28px}
+.card{background:#fff;border:1px solid var(--agua);border-radius:28px;overflow:hidden;box-shadow:0 10px 30px #3d6b6b14;display:flex;flex-direction:column}
+.foto{background:var(--agua-2);height:290px;display:grid;place-items:center;padding:18px;position:relative}
+.foto.beige{background:var(--beige)}
+.foto svg,.foto img{max-width:100%;height:100%;width:100%;object-fit:contain}
+.etiqueta{position:absolute;right:0;bottom:18px;background:var(--arena);font-weight:700;padding:5px 18px;border-radius:99px 0 0 99px}
+.info{padding:22px;display:flex;flex-direction:column;gap:16px;flex:1}
+.info h3{font-size:1.25rem;line-height:1.3}
+.info p{color:var(--suave);font-size:.92rem}
+fieldset{border:0}
+legend{font-weight:600;font-size:.9rem;margin-bottom:8px}
+.tallas{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.tallas input{position:absolute;opacity:0;pointer-events:none}
+.tallas label span{display:block;text-align:center;background:var(--agua-2);border:2px solid transparent;border-radius:14px;padding:7px 4px;cursor:pointer;font-weight:700;line-height:1.3}
+.tallas label small{display:block;font-weight:400;color:var(--suave);font-size:.75rem}
+.tallas input:checked+span{background:var(--rosa);border-color:var(--rosa-borde)}
+.tallas input:focus-visible+span{outline:3px solid var(--marino)}
+.tallas.una{grid-template-columns:1fr}
+.compra{margin-top:auto;display:flex;flex-direction:column;gap:12px}
+.precio{align-self:center;background:var(--rosa);border:2px solid var(--rosa-borde);border-radius:99px;padding:2px 30px;font-size:1.7rem;font-weight:700}
+.precio small{font-size:.85rem;font-weight:600}
+.fila{display:flex;gap:10px}
+.fila .btn{flex:1;padding-inline:12px}
+.cant{display:flex;align-items:center;border:2px solid var(--agua);border-radius:99px;background:#fff}
+.cant button{border:0;background:none;width:38px;height:40px;font-size:1.2rem;border-radius:99px}
+.cant output{min-width:22px;text-align:center;font-weight:600}
+
+/* Pasos y entrega */
+.beige-bg{background:var(--beige)}
+.pasos{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;list-style:none;counter-reset:p}
+.pasos li{background:#fff;border-radius:24px;padding:26px 20px;text-align:center;counter-increment:p}
+.pasos li::before{content:counter(p);display:grid;place-items:center;width:44px;height:44px;margin:0 auto 12px;border-radius:50%;background:var(--celeste-suave);font-weight:700}
+.pasos p{color:var(--suave);font-size:.92rem}
+.zonas{display:grid;grid-template-columns:1fr 1fr;gap:20px;max-width:720px;margin-inline:auto}
+.zona{background:var(--agua);border-radius:24px;padding:26px;text-align:center}
+.consulta{background:var(--celeste-suave);text-align:center}
+.consulta h2{margin-bottom:8px}
+.consulta p{margin-bottom:22px}
+footer{background:var(--agua);text-align:center;padding:32px 16px 90px;font-size:.9rem;color:var(--suave)}
+footer .marca{justify-content:center;margin-bottom:6px}
+
+/* Carrito */
+dialog{margin:0 0 0 auto;height:100%;max-height:100%;width:min(420px,100%);max-width:100%;border:0;background:var(--crema);color:var(--texto);padding:0}
+dialog::backdrop{background:#1d2a5666}
+.panel{padding:20px;display:flex;flex-direction:column;gap:16px;min-height:100%}
+.panel-top{display:flex;justify-content:space-between;align-items:center}
+.cerrar{border:0;background:var(--agua);width:38px;height:38px;border-radius:50%;font-size:1.2rem}
+.item{background:#fff;border:1px solid var(--agua);border-radius:18px;padding:12px 14px;margin-bottom:10px}
+.item div{display:flex;justify-content:space-between;align-items:center;gap:10px}
+.quitar{border:0;background:none;color:var(--rosa-texto);text-decoration:underline;font-size:.85rem}
+.total{display:flex;justify-content:space-between;font-size:1.2rem;font-weight:700}
+.campo{display:block;font-size:.85rem;font-weight:600;margin-bottom:10px}
+.campo input,.campo select{display:block;width:100%;margin-top:4px;font:inherit;font-weight:400;padding:10px 12px;border-radius:12px;border:2px solid var(--agua);background:#fff;color:var(--texto)}
+.nota{font-size:.82rem;color:var(--suave)}
+#resumen{white-space:pre-wrap;background:var(--beige);border-radius:14px;padding:12px;font:inherit;font-size:.85rem}
+
+.aviso{position:fixed;left:50%;bottom:20px;translate:-50% 0;background:var(--marino);color:#fff;border-radius:99px;padding:10px 22px;font-size:.9rem;opacity:0;pointer-events:none;transition:opacity .25s;z-index:9;white-space:nowrap}
+.aviso.ver{opacity:1}
+
+@media (max-width:760px){
+  nav{display:none}
+  .hero .wrap,.productos,.pasos,.zonas{grid-template-columns:1fr}
+  .hero{text-align:center;padding-top:28px}
+  .hero .logo{order:-1;width:210px}
+  .hero p{margin-inline:auto}
+  .chips,.acciones{justify-content:center}
+  section{padding:48px 0}
+  .marca b{font-size:1.2rem}.marca i{font-size:1.35rem}
+}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <a class="marca" href="#inicio"><b>Imperio</b><i>Baby</i></a>
+    <nav aria-label="Principal">
+      <a href="#productos">Productos</a>
+      <a href="#pedir">Cómo pedir</a>
+      <a href="#entrega">Dónde vendemos</a>
+    </nav>
+    <button class="carro-btn" id="abrir">🛒 Pedido <span id="contador">0</span></button>
+  </div>
+</header>
+
+<main>
+<div class="hero" id="inicio">
+  <svg class="deco" style="left:3%;top:22px" width="38" viewBox="0 0 40 40" aria-hidden="true"><path fill="#f2cf7e" d="M20 2l5 12 13 1-10 9 3 13-11-7-11 7 3-13L2 15l13-1z"/></svg>
+  <svg class="deco" style="right:4%;bottom:24px;animation-delay:-2s" width="110" viewBox="0 0 120 70" aria-hidden="true"><path fill="#fff" d="M25 65a22 22 0 010-44 28 28 0 0152-4 20 20 0 0124 16 17 17 0 01-5 32z"/></svg>
+  <div class="wrap">
+    <div>
+      <h1>Pañales Aiwibi, <em>ahora más cerca de ti</em></h1>
+      <p>Todas las tallas para tu bebé. Arma tu pedido en línea y coordina la entrega con nosotros.</p>
+      <div class="chips">
+        <span class="chip">📍 Nueva Imperial</span>
+        <span class="chip">📍 Temuco</span>
+        <span class="chip">🚛 A domicilio en Nueva Imperial</span>
+      </div>
+      <div class="acciones">
+        <a class="btn" href="#productos">Ver productos</a>
+        <a class="btn claro" href="https://www.instagram.com/imperiobaby_21/" target="_blank" rel="noopener">Instagram</a>
+      </div>
+    </div>
+    <!-- Logo provisorio. Si existe img/logo.png se muestra el original. -->
+    <div class="logo" data-foto="img/logo.png" data-alt="Imperio Baby, pañales y cuidado de bebé">
+      <svg viewBox="0 0 300 300" role="img" aria-label="Imperio Baby, pañales y cuidado de bebé">
+        <circle cx="150" cy="150" r="145" fill="#fffdf9"/>
+        <circle cx="150" cy="150" r="134" fill="none" stroke="#cdbdb8" stroke-width="1.5"/>
+        <g fill="none" stroke="#8c7671" stroke-width="2.5" stroke-linecap="round">
+          <path d="M112 91c-3-27 15-45 38-45s40 17 38 40"/>
+          <path d="M152 47c-3-11 11-14 11-5"/>
+          <path d="M130 75q7 6 14 0M160 75q7 6 14 0M147 87q5 4 10 0"/>
+          <path d="M101 99c20-13 43 5 49 1s30-16 50-1"/>
+        </g>
+        <path fill="#e3a6ae" d="M210 66c-8-6-12-10-9-14 3-3 7-2 9 2 2-4 7-5 9-2 3 4-1 8-9 14z"/>
+        <text x="150" y="162" text-anchor="middle" font-family="Lora,serif" font-size="58" fill="#8c7671">Imperio</text>
+        <text x="158" y="210" text-anchor="middle" font-family="'Dancing Script',cursive" font-size="58" fill="#e09aa5">Baby</text>
+        <text x="150" y="242" text-anchor="middle" font-family="Poppins,sans-serif" font-size="10.5" letter-spacing="1.5" fill="#8c7671">PAÑALES Y CUIDADO DE BEBÉ</text>
+      </svg>
+    </div>
+  </div>
+</div>
+
+<section id="productos">
+  <div class="wrap">
+    <h2>Nuestros productos</h2>
+    <p class="sub">Elige la talla y la cantidad de paquetes.</p>
+    <div class="productos" id="lista"></div>
+  </div>
+</section>
+
+<section class="beige-bg" id="pedir">
+  <div class="wrap">
+    <h2>¿Cómo pedir?</h2>
+    <p class="sub">En tres pasos.</p>
+    <ol class="pasos">
+      <li><h3>Elige</h3><p>Selecciona talla y cantidad y agrégalas a tu pedido.</p></li>
+      <li><h3>Envía</h3><p>Completa tu nombre y comuna y mándanos el resumen.</p></li>
+      <li><h3>Coordina</h3><p>Confirmamos contigo la disponibilidad, el pago y la entrega.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section id="entrega">
+  <div class="wrap">
+    <h2>Dónde vendemos</h2>
+    <p class="sub">Estamos en la Región de La Araucanía.</p>
+    <div class="zonas">
+      <div class="zona"><h3>📍 Nueva Imperial</h3><p>Con entrega a domicilio 🚛</p></div>
+      <div class="zona"><h3>📍 Temuco</h3><p>Escríbenos para coordinar la entrega.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="consulta">
+  <div class="wrap">
+    <h2>Consulta por la talla que necesitas ⭐</h2>
+    <p>Te ayudamos a elegir.</p>
+    <a class="btn" id="contacto" target="_blank" rel="noopener">Escríbenos</a>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="marca"><b>Imperio</b><i>Baby</i></div>
+  <p>Pañales y cuidado de bebé · Nueva Imperial y Temuco</p>
+  <p><a href="https://www.instagram.com/imperiobaby_21/" target="_blank" rel="noopener">@imperiobaby_21</a></p>
+</footer>
+
+<dialog id="carro" aria-labelledby="carro-titulo">
+  <div class="panel">
+    <div class="panel-top">
+      <h2 id="carro-titulo">Tu pedido</h2>
+      <button class="cerrar" id="cerrar" aria-label="Cerrar">✕</button>
+    </div>
+    <div id="items"></div>
+    <form id="form" hidden>
+      <div class="total"><span>Total productos</span><span id="total"></span></div>
+      <p class="nota" style="margin-bottom:14px">El valor del despacho, si corresponde, se confirma al coordinar.</p>
+      <label class="campo">Nombre<input name="nombre" required autocomplete="name"></label>
+      <label class="campo">Comuna
+        <select name="comuna" id="comuna"><option>Nueva Imperial</option><option>Temuco</option></select>
+      </label>
+      <label class="campo">Dirección o punto de entrega<input name="direccion" required autocomplete="street-address"></label>
+      <button class="btn full" id="enviar" type="submit"></button>
+      <p class="nota" id="ayuda" style="margin-top:10px"></p>
+      <pre id="resumen" hidden></pre>
+    </form>
+  </div>
+</dialog>
+
+<div class="aviso" id="aviso" role="status"></div>
+
+<script>
+/* ============ EDITA AQUÍ ============ */
+// Número de WhatsApp con código de país, solo dígitos. Ej: '569XXXXXXXX'.
+// Mientras esté vacío, el pedido se copia y se envía por mensaje de Instagram.
+const WHATSAPP = '';
+
+const PRODUCTOS = [
+  { id:'premium', nombre:'Pañales Premium', detalle:'Aiwibi. Tallas y unidades por paquete.', precio:7990,
+    foto:'img/premium.png', fondo:'',
+    tallas:[['P',32],['M',30],['G',26],['XG',24],['XXG',22],['XXXG',20]] },
+  { id:'pants', nombre:'Pañales Pants “Máxima Comodidad”', detalle:'Aiwibi. Paquete de 32 unidades. Hasta 14 hrs de protección nocturna.', precio:14990,
+    foto:'img/pants.png', fondo:'beige',
+    tallas:[['XXXG',32]] }
+];
+/* ==================================== */
+
+// Dibujos provisorios: se reemplazan solos si existe la foto en la carpeta img/.
+const DIBUJOS = {
+  premium:`<svg viewBox="0 0 240 220" aria-hidden="true"><path d="M82 45V26q0-12 12-12h52q12 0 12 12v19" fill="none" stroke="#b9c3c9" stroke-width="8"/><rect x="30" y="40" width="180" height="166" rx="20" fill="#fff" stroke="#d5dee2"/><rect x="30" y="58" width="180" height="32" fill="#1d2a56"/><text x="120" y="80" text-anchor="middle" fill="#fff" font-weight="700" font-size="18">PañaLes</text><text x="120" y="130" text-anchor="middle" fill="#1d2a56" font-weight="700" font-size="40">aiwibi</text><text x="120" y="152" text-anchor="middle" fill="#675c5f" font-size="12">Pañales de bebé Premium</text><text x="120" y="188" text-anchor="middle" font-size="26">🐨</text></svg>`,
+  pants:`<svg viewBox="0 0 240 220" aria-hidden="true"><rect x="52" y="10" width="136" height="200" rx="16" fill="#1d2a56"/><text x="120" y="62" text-anchor="middle" fill="#fff" font-weight="700" font-size="36">aiwibi</text><text x="120" y="86" text-anchor="middle" fill="#fff" font-size="12">Máxima Comodidad</text><text x="120" y="142" text-anchor="middle" font-size="42">🐨🌙</text><text x="120" y="186" text-anchor="middle" fill="#f2cf7e" font-size="20">★★★★★</text></svg>`
+};
+
+const $ = s => document.querySelector(s);
+const pesos = n => '$' + n.toLocaleString('es-CL');
+const buscar = id => PRODUCTOS.find(p => p.id === id);
+
+function cargarFoto(caja, src, alt){
+  const img = new Image();
+  img.alt = alt;
+  img.onload = () => caja.querySelector('svg').replaceWith(img);
+  img.src = src;
+}
+
+$('#lista').innerHTML = PRODUCTOS.map(p => `
+  <article class="card" data-id="${p.id}">
+    <div class="foto ${p.fondo}">${DIBUJOS[p.id]}<span class="etiqueta">1x ${pesos(p.precio)}</span></div>
+    <div class="info">
+      <div><h3>${p.nombre}</h3><p>${p.detalle}</p></div>
+      <fieldset>
+        <legend>Talla</legend>
+        <div class="tallas ${p.tallas.length === 1 ? 'una' : ''}">
+          ${p.tallas.map(([t,u]) => `<label><input type="radio" name="t-${p.id}" value="${t}" ${p.tallas.length === 1 ? 'checked' : ''}><span>${t}<small>${u} un</small></span></label>`).join('')}
+        </div>
+      </fieldset>
+      <div class="compra">
+        <div class="precio"><small>1x</small> ${pesos(p.precio)}</div>
+        <div class="fila">
+          <div class="cant"><button type="button" data-paso="-1" aria-label="Menos paquetes">−</button><output>1</output><button type="button" data-paso="1" aria-label="Más paquetes">+</button></div>
+          <button type="button" class="btn agregar">Agregar al pedido</button>
+        </div>
+      </div>
+    </div>
+  </article>`).join('');
+
+document.querySelectorAll('.card').forEach(c => {
+  const p = buscar(c.dataset.id);
+  cargarFoto(c.querySelector('.foto'), p.foto, p.nombre);
+});
+const logo = $('.logo');
+cargarFoto(logo, logo.dataset.foto, logo.dataset.alt);
+
+/* Carrito (se guarda en este navegador) */
+let carro = {};
+try {
+  const guardado = JSON.parse(localStorage.getItem('imperio-carro') || '{}');
+  for (const [k,n] of Object.entries(guardado)) {
+    const [id,t] = k.split('|');
+    if (buscar(id)?.tallas.some(x => x[0] === t) && Number.isInteger(n) && n > 0) carro[k] = n;
+  }
+} catch {}
+
+let avisoTimer;
+function avisar(texto){
+  const a = $('#aviso');
+  a.textContent = texto; a.classList.add('ver');
+  clearTimeout(avisoTimer);
+  avisoTimer = setTimeout(() => a.classList.remove('ver'), 2200);
+}
+
+function pintar(){
+  const entradas = Object.entries(carro);
+  let total = 0, cuenta = 0;
+  $('#items').innerHTML = entradas.length ? entradas.map(([k,n]) => {
+    const [id,t] = k.split('|'), p = buscar(id);
+    total += p.precio * n; cuenta += n;
+    return `<div class="item" data-k="${k}">
+      <div><strong>${p.nombre}</strong><button class="quitar" data-quitar>Quitar</button></div>
+      <p class="nota">Talla ${t}</p>
+      <div><span class="cant"><button data-c="-1" aria-label="Menos">−</button><output>${n}</output><button data-c="1" aria-label="Más">+</button></span><b>${pesos(p.precio*n)}</b></div>
+    </div>`;
+  }).join('') : '<p>Aún no agregas productos. 🧸</p>';
+  $('#form').hidden = !entradas.length;
+  $('#total').textContent = pesos(total);
+  $('#contador').textContent = cuenta;
+  $('#resumen').hidden = true;
+  try { localStorage.setItem('imperio-carro', JSON.stringify(carro)); } catch {}
+}
+
+$('#lista').addEventListener('click', e => {
+  const card = e.target.closest('.card');
+  if (!card) return;
+  const salida = card.querySelector('output');
+  const paso = e.target.closest('[data-paso]');
+  if (paso) salida.value = Math.min(20, Math.max(1, +salida.value + +paso.dataset.paso));
+  if (e.target.closest('.agregar')) {
+    const talla = card.querySelector('input:checked');
+    if (!talla) { avisar('Primero elige una talla'); card.querySelector('input').focus(); return; }
+    const k = card.dataset.id + '|' + talla.value;
+    carro[k] = (carro[k] || 0) + +salida.value;
+    salida.value = 1;
+    pintar();
+    avisar('¡Agregado a tu pedido! 💗');
+  }
+});
+
+$('#items').addEventListener('click', e => {
+  const b = e.target.closest('button');
+  if (!b) return;
+  const k = b.closest('.item').dataset.k;
+  if (b.dataset.c) carro[k] += +b.dataset.c;
+  if ('quitar' in b.dataset || carro[k] < 1) delete carro[k];
+  pintar();
+});
+
+$('#abrir').onclick = () => $('#carro').showModal();
+$('#cerrar').onclick = () => $('#carro').close();
+$('#carro').addEventListener('click', e => { if (e.target === $('#carro')) $('#carro').close(); });
+
+$('#contacto').href = WHATSAPP
+  ? `https://wa.me/${WHATSAPP}?text=${encodeURIComponent('Hola Imperio Baby, quiero consultar por una talla.')}`
+  : 'https://ig.me/m/imperiobaby_21';
+$('#enviar').textContent = WHATSAPP ? 'Enviar pedido por WhatsApp' : 'Copiar pedido y abrir Instagram';
+$('#ayuda').textContent = WHATSAPP ? '' : 'Se copiará tu pedido. Pégalo en el chat de Instagram y envíalo.';
+
+$('#form').addEventListener('submit', e => {
+  e.preventDefault();
+  const d = new FormData(e.target);
+  let total = 0;
+  const lineas = Object.entries(carro).map(([k,n]) => {
+    const [id,t] = k.split('|'), p = buscar(id);
+    total += p.precio * n;
+    return `• ${n} x ${p.nombre}, talla ${t}: ${pesos(p.precio*n)}`;
+  });
+  const texto = ['Hola Imperio Baby, quiero hacer este pedido:', ...lineas,
+    `Total productos: ${pesos(total)}`, `Nombre: ${d.get('nombre')}`,
+    `Comuna: ${d.get('comuna')}`, `Entrega: ${d.get('direccion')}`].join('\n');
+
+  if (WHATSAPP) {
+    window.open(`https://wa.me/${WHATSAPP}?text=${encodeURIComponent(texto)}`, '_blank', 'noopener');
+    return;
+  }
+  // El resumen queda visible por si el navegador no permite copiar.
+  const r = $('#resumen');
+  r.textContent = texto; r.hidden = false;
+  navigator.clipboard?.writeText(texto).then(
+    () => { $('#ayuda').textContent = '✅ Pedido copiado. Pégalo en el chat de Instagram.'; },
+    () => { $('#ayuda').textContent = 'No se pudo copiar solo: copia el resumen de abajo.'; });
+  window.open('https://ig.me/m/imperiobaby_21', '_blank', 'noopener');
+});
+
+pintar();
+</script>
+</body>
+</html>
