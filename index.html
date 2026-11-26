@@ -62,9 +62,9 @@ nav a:hover{color:var(--rosa-texto)}
 /* Productos */
 .productos{display:grid;grid-template-columns:1fr 1fr;gap:28px}
 .card{background:#fff;border:1px solid var(--agua);border-radius:28px;overflow:hidden;box-shadow:0 10px 30px #3d6b6b14;display:flex;flex-direction:column}
-.foto{background:var(--agua-2);height:290px;display:grid;place-items:center;padding:18px;position:relative}
+.foto{background:#e0ecec;height:290px;display:grid;place-items:center;padding:18px;position:relative}
 .foto.beige{background:var(--beige)}
-.foto svg,.foto img{max-width:100%;height:100%;width:100%;object-fit:contain}
+.foto svg,.foto img{position:absolute;top:18px;left:18px;width:calc(100% - 36px);height:calc(100% - 36px);object-fit:contain}
 .etiqueta{position:absolute;right:0;bottom:18px;background:var(--arena);font-weight:700;padding:5px 18px;border-radius:99px 0 0 99px}
 .info{padding:22px;display:flex;flex-direction:column;gap:16px;flex:1}
 .info h3{font-size:1.25rem;line-height:1.3}
@@ -264,7 +264,7 @@ const PRODUCTOS = [
     foto:'img/premium.png', fondo:'',
     tallas:[['P',32],['M',30],['G',26],['XG',24],['XXG',22],['XXXG',20]] },
   { id:'pants', nombre:'Pañales Pants “Máxima Comodidad”', detalle:'Aiwibi. Paquete de 32 unidades. Hasta 14 hrs de protección nocturna.', precio:14990,
-    foto:'img/pants.png', fondo:'beige',
+    foto:'img/pants.png', fondo:'',
     tallas:[['XXXG',32]] }
 ];
 /* ==================================== */
